@@ -109,12 +109,3 @@
     background-position: 0% 50%;
   }
 }
-
-@keyframes float {
-  0%, 100% {
-    transform: translateZ(30px);
-  }
-  50% {
-    transform: translateZ(50px);
-  }
-}
