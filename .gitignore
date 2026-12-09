@@ -35,3 +35,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local-only portfolio archive & screenshots (never push to GitHub)
+/src/app/backup-preview/
+/screenshot/
