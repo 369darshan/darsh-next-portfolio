@@ -1,0 +1,45 @@
+[
+  {
+    "code": "01",
+    "period": "2021 — PRESENT",
+    "role": "Full Stack Developer",
+    "company": "Independent Freelancer",
+    "location": "Remote",
+    "glowColor": "lime",
+    "summary": "Delivered end-to-end web solutions for clients, spanning custom storefronts, SaaS workflows, interactive data visualizations, and admin dashboards.",
+    "highlights": [
+      "Built Next.js & TypeScript eCommerce platforms with Stripe payments and Clerk auth",
+      "Architected multi-role admin dashboards backed by Prisma, MySQL, and MongoDB",
+      "Engineered responsive UI systems and 60fps Three.js / Framer Motion interactions"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "MongoDB",
+      "Stripe"
+    ]
+  },
+  {
+    "code": "02",
+    "period": "2019 — 2021",
+    "role": "React Developer",
+    "company": "CometDigisol",
+    "location": "Hybrid",
+    "glowColor": "cyan",
+    "summary": "Led frontend development of production React applications, establishing reusable component architectures and predictable state management.",
+    "highlights": [
+      "Built modular React interfaces and Redux state pipelines for client web portals",
+      "Refactored legacy UI modules into maintainable TypeScript component libraries",
+      "Partnered with designers to ship pixel-accurate, accessible user experiences"
+    ],
+    "stack": [
+      "React.js",
+      "JavaScript",
+      "Redux",
+      "SCSS",
+      "REST APIs"
+    ]
+  }
+]

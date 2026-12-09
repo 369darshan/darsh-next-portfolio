@@ -1,0 +1,69 @@
+[
+  {
+    "id": "frontend",
+    "code": "01",
+    "label": "Frontend & Interactive",
+    "glowColor": "lime",
+    "items": [
+      "React.js",
+      "Next.js 14",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "Redux",
+      "Three.js",
+      "Framer Motion"
+    ]
+  },
+  {
+    "id": "backend",
+    "code": "02",
+    "label": "Backend & Databases",
+    "glowColor": "cyan",
+    "items": [
+      "Node.js",
+      "Nest.js",
+      "Express.js",
+      "Prisma",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB"
+    ]
+  },
+  {
+    "id": "styling",
+    "code": "03",
+    "label": "Styling & Design Systems",
+    "glowColor": "purple",
+    "items": [
+      "Tailwind CSS",
+      "SCSS",
+      "Figma"
+    ]
+  },
+  {
+    "id": "tools",
+    "code": "04",
+    "label": "Tools & Deployment",
+    "glowColor": "amber",
+    "items": [
+      "Docker",
+      "AWS",
+      "Vercel",
+      "Firebase",
+      "Git",
+      "Webpack",
+      "Vite"
+    ]
+  },
+  {
+    "id": "ai",
+    "code": "05",
+    "label": "AI Technologies",
+    "glowColor": "rose",
+    "items": [
+      "OpenAI API",
+      "LangChain",
+      "Hugging Face"
+    ]
+  }
+]

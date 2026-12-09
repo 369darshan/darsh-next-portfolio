@@ -1,0 +1,332 @@
+[
+  {
+    "id": 8,
+    "slug": "aamber-fashion",
+    "status": "published",
+    "color": "from-amber-300 to-rose-300",
+    "title": "Aamber Fashion",
+    "category": "Production eCommerce",
+    "year": "2026",
+    "stack": "Next.js · Express · MongoDB · Razorpay",
+    "desc": "Production ethnic-wear eCommerce storefront and custom admin panel built with Next.js App Router, Node.js/Express, MongoDB, and Razorpay checkout.",
+    "img": "/projects/aamber-fashion/home.png",
+    "link": "https://www.aamberfashion.com",
+    "details": {
+      "description": "A production eCommerce platform for Aamber Fashion featuring a Next.js App Router storefront, a separate Node.js/Express and MongoDB backend on Railway with real-time WebSocket updates, and a custom admin panel for catalog, inventory, and order operations.",
+      "features": [
+        "Next.js App Router storefront with server prerendering and CDN-backed media delivery",
+        "Razorpay checkout integration for online payments and order verification",
+        "Customer authentication with Google Sign-In and reCAPTCHA Enterprise protection",
+        "Wishlist, category browsing, new arrivals, sale filtering, and product detail views",
+        "Dedicated Node.js/Express + MongoDB backend with REST APIs and WebSocket events",
+        "Custom admin panel for managing products, categories, inventory, and customer orders"
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Razorpay",
+        "WebSockets",
+        "TailwindCSS"
+      ],
+      "images": [
+        "/projects/aamber-fashion/home.png",
+        "/projects/aamber-fashion/product-detail.png",
+        "/projects/aamber-fashion/categories.png",
+        "/projects/aamber-fashion/about.png"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "slug": "visutation",
+    "status": "published",
+    "color": "from-pink-300 to-blue-300",
+    "title": "Visutation",
+    "category": "Algorithm Visualizer",
+    "year": "2024",
+    "stack": "React · TypeScript · Framer Motion · Tailwind",
+    "desc": "Visutation is a Sorting Visualizer. It shows visually working of different Sorting Algorithms.",
+    "img": "/projects/Visutation/darsh-visutation.png",
+    "link": "https://darsh-visutation.vercel.app/",
+    "details": {
+      "description": "A dynamic sorting algorithm visualizer that helps users understand how different sorting algorithms work through interactive animations.",
+      "features": [
+        "Interactive visualization of popular sorting algorithms",
+        "Real-time speed control for animations",
+        "Step-by-step execution mode",
+        "Algorithm complexity information",
+        "Responsive design for all devices"
+      ],
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "Framer Motion",
+        "TailwindCSS"
+      ],
+      "images": [
+        "/projects/Visutation/darsh-visutation.png"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "slug": "client-ecommerce",
+    "status": "published",
+    "color": "from-red-300 to-blue-300",
+    "title": "NextJs eCommerce",
+    "category": "Full Stack Commerce",
+    "year": "2024",
+    "stack": "Next.js · TypeScript · Stripe · Clerk Auth",
+    "desc": "A modern eCommerce platform built with Next.js, featuring a responsive design, dynamic product catalog, and secure payment integration with Stripe.",
+    "img": "/projects/client-ecommerce/client-home.png",
+    "link": "",
+    "details": {
+      "description": "A full-featured eCommerce platform built with Next.js, offering a seamless shopping experience with secure payment processing.",
+      "features": [
+        "Responsive design for all devices",
+        "Dynamic product catalog",
+        "Shopping cart functionality",
+        "User authentication",
+        "Secure payment processing"
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "Stripe",
+        "Clerk Auth"
+      ],
+      "images": [
+        "/projects/client-ecommerce/client-home.png",
+        "/projects/client-ecommerce/client-store.png",
+        "/projects/client-ecommerce/client-modal.png",
+        "/projects/client-ecommerce/client-cart.png"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "slug": "admin-ecommerce",
+    "status": "published",
+    "color": "from-blue-300 to-violet-300",
+    "title": "Admin Dashboard",
+    "category": "eCommerce Control Plane",
+    "year": "2024",
+    "stack": "Next.js · Prisma · MySQL · Clerk Auth",
+    "desc": "A comprehensive admin dashboard with advanced analytics, user management, and real-time data visualization built using Next.js and TailwindCSS.",
+    "img": "/projects/Admin-ecommerce/admin-Product-Edit.png",
+    "link": "",
+    "details": {
+      "description": "A powerful admin dashboard for managing the eCommerce platform, providing comprehensive data visualization and management tools.",
+      "features": [
+        "Product management",
+        "Category and size management",
+        "Order tracking and management",
+        "Store settings configuration",
+        "Billboard management",
+        "Analytics dashboard"
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "MySQL",
+        "TailwindCSS",
+        "Clerk Auth"
+      ],
+      "images": [
+        "/projects/Admin-ecommerce/admin-Product-Edit.png",
+        "/projects/Admin-ecommerce/admin-Product.png",
+        "/projects/Admin-ecommerce/admin-category.png",
+        "/projects/Admin-ecommerce/admin-billboards.png",
+        "/projects/Admin-ecommerce/admin-sizes.png",
+        "/projects/Admin-ecommerce/admin-color.png",
+        "/projects/Admin-ecommerce/admin-store.png"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "slug": "agency-project-tracker",
+    "status": "published",
+    "color": "from-violet-300 to-purple-300",
+    "title": "Agency Project Tracker",
+    "category": "SaaS Workflow Suite",
+    "year": "2023",
+    "stack": "Next.js · TypeScript · Prisma · MySQL",
+    "desc": "A comprehensive project management system for agencies, featuring user roles, project tracking, and detailed analytics.",
+    "img": "/projects/Agency-project-tracker/home.png",
+    "link": "",
+    "details": {
+      "description": "A robust project management system designed for agencies to track projects, manage teams, and monitor progress efficiently.",
+      "features": [
+        "User role management",
+        "Project tracking and analytics",
+        "Team management",
+        "Permission-based access control",
+        "Settings customization",
+        "User authentication"
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "MySQL",
+        "TailwindCSS"
+      ],
+      "images": [
+        "/projects/Agency-project-tracker/home.png",
+        "/projects/Agency-project-tracker/Login.png",
+        "/projects/Agency-project-tracker/signup.png",
+        "/projects/Agency-project-tracker-Dashboard/dashboard.png",
+        "/projects/Agency-project-tracker-Dashboard/projects.png",
+        "/projects/Agency-project-tracker-Dashboard/permissions.png",
+        "/projects/Agency-project-tracker-Dashboard/settings.png",
+        "/projects/Agency-project-tracker-Dashboard/users.png",
+        "/projects/Agency-project-tracker-Dashboard/user.png"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "slug": "agency-project-tracker-dashboard",
+    "status": "published",
+    "color": "from-purple-300 to-pink-300",
+    "title": "Agency Project Tracker-Dashboard",
+    "category": "Analytics & Role Dashboard",
+    "year": "2023",
+    "stack": "Next.js · Prisma · MySQL · Tailwind",
+    "desc": "A dynamic dashboard interface for the Agency Project Tracker, providing real-time analytics, customizable widgets, and interactive data visualizations for project performance monitoring.",
+    "img": "/projects/Agency-project-tracker-Dashboard/dashboard.png",
+    "link": "",
+    "details": {
+      "description": "A dynamic dashboard interface for the Agency Project Tracker, providing real-time analytics, customizable widgets, and interactive data visualizations for project performance monitoring.",
+      "features": [
+        "User role management",
+        "Project tracking and analytics",
+        "Team management",
+        "Permission-based access control",
+        "Settings customization",
+        "User authentication"
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "MySQL",
+        "TailwindCSS"
+      ],
+      "images": [
+        "/projects/Agency-project-tracker/home.png",
+        "/projects/Agency-project-tracker/Login.png",
+        "/projects/Agency-project-tracker/signup.png",
+        "/projects/Agency-project-tracker-Dashboard/dashboard.png",
+        "/projects/Agency-project-tracker-Dashboard/projects.png",
+        "/projects/Agency-project-tracker-Dashboard/permissions.png",
+        "/projects/Agency-project-tracker-Dashboard/settings.png",
+        "/projects/Agency-project-tracker-Dashboard/users.png",
+        "/projects/Agency-project-tracker-Dashboard/user.png"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "slug": "agriadmin",
+    "status": "published",
+    "color": "from-purple-300 to-pink-300",
+    "title": "agriKart-Admin",
+    "category": "Agri B2B Admin Suite",
+    "year": "2023",
+    "stack": "Next.js · TypeScript · MongoDB · JWT",
+    "desc": "A comprehensive e-commerce admin dashboard for managing an agricultural products marketplace, with complete control over products, orders, and users.",
+    "img": "/projects/agriadmin/01-dashboard.png",
+    "link": "",
+    "details": {
+      "description": "An advanced admin dashboard for agriKart e-commerce platform that enables complete management of the agricultural marketplace. Features include product catalog management, order processing, user management, and analytics tracking for an efficient operation.",
+      "features": [
+        "product management",
+        "Inventory tracking",
+        "Order processing and fulfillment workflow",
+        "Customer account management",
+        "Sales analytics and reporting",
+        "Category and tag management",
+        "Inventory alerts and low stock notifications",
+        "Order status tracking",
+        "User role and permissions management",
+        "Product image gallery management",
+        "Bulk product import/export",
+        "Order history and invoice generation",
+        "Customer support ticket system"
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "MongoDB",
+        "TailwindCSS",
+        "JWT Authentication"
+      ],
+      "images": [
+        "/projects/agriadmin/01-dashboard.png",
+        "/projects/agriadmin/02-products.png",
+        "/projects/agriadmin/03-addproduct.png",
+        "/projects/agriadmin/04-editproduct.png",
+        "/projects/agriadmin/05-categories.png",
+        "/projects/agriadmin/06-order.png",
+        "/projects/agriadmin/07-orderdetail.png",
+        "/projects/agriadmin/08-promo.png",
+        "/projects/agriadmin/09-promogen.png",
+        "/projects/agriadmin/10-review.png",
+        "/projects/agriadmin/11-user.png"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "slug": "agriuser",
+    "status": "published",
+    "color": "from-purple-300 to-pink-300",
+    "title": "agriKart-User",
+    "category": "Agri B2B Storefront",
+    "year": "2023",
+    "stack": "Next.js · TypeScript · MongoDB · Tailwind",
+    "desc": "A comprehensive e-commerce platform for buying and selling agricultural products, featuring user roles, project tracking, and detailed analytics.",
+    "img": "/projects/agriuser/01-home.png",
+    "link": "",
+    "details": {
+      "description": "A robust project management system designed for agencies to track projects, manage teams, and monitor progress efficiently.",
+      "features": [
+        "User Dashboard",
+        "User Profile Management",
+        "User Address Management",
+        "User Order Management",
+        "User Order Details Management"
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "MongoDB",
+        "TailwindCSS"
+      ],
+      "images": [
+        "/projects/agriuser/01-home.png",
+        "/projects/agriuser/02-products.png",
+        "/projects/agriuser/03-productdetails.png",
+        "/projects/agriuser/04-info.png",
+        "/projects/agriuser/05-category.png",
+        "/projects/agriuser/06-about.png",
+        "/projects/agriuser/07-contact.png",
+        "/projects/agriuser/08-cart.png",
+        "/projects/agriuser/09-checkout.png",
+        "/projects/agriuser/10-payment.png",
+        "/projects/agriuser/11-profile.png",
+        "/projects/agriuser/12-profileedit.png",
+        "/projects/agriuser/13-order.png",
+        "/projects/agriuser/14-login.png",
+        "/projects/agriuser/15-signup.png"
+      ]
+    }
+  }
+]

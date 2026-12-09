@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "indexCode": "[INDEX: 001]",
+    "availabilityStatus": "STATUS: AVAILABLE FOR HIRE",
+    "locationLabel": "LOCATION: REMOTE / HYBRID",
+    "headlinePrefix": "CRAFTING",
+    "headlineAccent": "HIGH-UTILITY",
+    "headlineSuffix": "DIGITAL SYSTEMS.",
+    "bio": "Software engineer specializing in fast frontends, robust Node/Next backends, and responsive 3D WebGL components. No fluff, just resilient code.",
+    "email": "contact@darsh.dev"
+  },
+  "ticker": [
+    "DARSH PATEL // FULL STACK DEVELOPER",
+    "TYPESCRIPT & NEXT.JS 14",
+    "THREE.JS & INTERACTIVE GRAPHICS",
+    "AVAILABLE FOR CONTRACTS & ROLES 2026"
+  ],
+  "terminal": {
+    "workspacePrompt": "darsh@workspace:~",
+    "runtimeBadge": "node v20.x · next 14",
+    "coreStackText": "Core Stack: React 18, Next.js App Router, TypeScript, Tailwind CSS, Node.js, Prisma, PostgreSQL.",
+    "metrics": [
+      {
+        "label": "Years Experience",
+        "value": "4+ Years"
+      },
+      {
+        "label": "Production Projects",
+        "value": "12+ Built"
+      },
+      {
+        "label": "Specialization",
+        "value": "Full Stack & 3D"
+      },
+      {
+        "label": "Location / Timezone",
+        "value": "IST (UTC+5:30)"
+      }
+    ]
+  },
+  "sections": {
+    "worksYearRange": "[2021–2026]",
+    "experiencePeriodRange": "[TRACK RECORD // 2019–2026]",
+    "footerEdition": "DARSH.DEV // 2026 EDITION",
+    "footerStackNote": "BUILT WITH NEXT.JS 14 · TYPESCRIPT · TAILWIND"
+  },
+  "contact": {
+    "headline": "LET'S ENGINEER SOMETHING EXCEPTIONAL.",
+    "subtext": "Available for full-stack roles, technical consulting, and select freelance builds. Send a message directly or copy my email below."
+  },
+  "socials": {
+    "showGithub": true,
+    "githubUrl": "https://github.com/369darshan",
+    "githubHandle": "369darshan",
+    "showLinkedin": false,
+    "linkedinUrl": "https://linkedin.com/in/369darshan"
+  },
+  "seo": {
+    "siteUrl": "https://369darshan.vercel.app",
+    "title": "Darsh Patel | Full Stack Developer & Creative Technologist",
+    "description": "Full Stack Developer specializing in fast Next.js frontends, robust Node/TypeScript backends, and interactive Three.js WebGL experiences.",
+    "keywords": [
+      "Darsh Patel",
+      "Full Stack Developer",
+      "Next.js",
+      "TypeScript",
+      "Three.js",
+      "React",
+      "Portfolio"
+    ],
+    "ogTitle": "Darsh Patel | Full Stack Developer & Creative Technologist",
+    "ogDescription": "Fast frontends, robust Node/Next backends, and responsive 3D WebGL components. No fluff, just resilient code.",
+    "twitterTitle": "Darsh Patel | Full Stack Developer",
+    "twitterDescription": "Fast frontends, robust Node/Next backends, and responsive 3D WebGL components.",
+    "personName": "Darsh Patel",
+    "jobTitle": "Full Stack Developer"
+  }
+}
